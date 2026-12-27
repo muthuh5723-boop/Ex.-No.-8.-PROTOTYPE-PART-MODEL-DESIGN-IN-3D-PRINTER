@@ -1,9 +1,8 @@
 # Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
-### DATE: 
+
 ## AIM: 
 ### To prototype the given part model design in 3D Printer.
-
 ## REQUIREMENTS:
 ### ●	3D Printer machine.
 ### ●	CURA 4.0 Software.
@@ -47,8 +46,9 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+
+### Name:Muthu Arunachalam.C
+### Register Number:26014620
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
